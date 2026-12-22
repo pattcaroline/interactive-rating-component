@@ -203,7 +203,7 @@ input {
   outline-offset: 3px;
 }
 
-.rating__label:not(:checked) + .rating__label:hover {
+.rating__input:not(:checked) + .rating__label:hover {
   background-color: var(--white);
   color: var(--grey-950);
 }
