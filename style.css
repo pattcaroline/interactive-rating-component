@@ -213,8 +213,14 @@ input {
   transform: scale(0.96);
 }
 
+.rating__submit:hover,
 .rating__submit:focus-visible {
   background-color: var(--white);
+}
+
+.rating__submit:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
 }
 
 /*  ======================
@@ -293,12 +299,6 @@ input {
   .rating__icon {
     width: 3rem;
     height: 3rem;
-  }
-
-  .rating__heading,
-  .feedback__heading {
-    font-size: var(--heading-font-size);
-    line-height: 1.25;
   }
 
   .rating__description,
